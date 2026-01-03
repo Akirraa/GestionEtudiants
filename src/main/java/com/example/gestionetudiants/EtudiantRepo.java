@@ -1,4 +1,9 @@
 package com.example.gestionetudiants;
 
-public interface EtudiantRepo {
+import org.springframework.data.repository.CrudRepository;
+import org.springframework.data.rest.core.annotation.RepositoryRestResource;
+
+@RepositoryRestResource(path = "etudiants")
+public interface EtudiantRepo extends CrudRepository<Etudiant, Integer> {
+
 }
